@@ -1,16 +1,50 @@
-# React + Vite
+# Celebrare Photo Gallery App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This project is a **React Photo Gallery Web App** built as part of the **Frontend Intern Pre-Screening Assignment for Celebrare**.
 
-Currently, two official plugins are available:
+The application fetches photos from a public API, displays them in a responsive grid, allows users to search by author name, and mark photos as favourites.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Tech Stack
 
-## React Compiler
+- React (with Vite)
+- Tailwind CSS
+- JavaScript
+- React Hooks
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 📌 Features
 
-## Expanding the ESLint configuration
+1. **Fetch Photos from API**
+   - Photos are fetched from the Picsum API.
+   - Loading and error states are handled.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+2. **Responsive Photo Grid**
+   - Desktop: 4 columns
+   - Tablet: 2 columns
+   - Mobile: 1 column
+
+3. **Search Filter**
+   - Real-time filtering of photos by author name.
+
+4. **Favourites System**
+   - Users can mark photos as favourites.
+   - Implemented using **useReducer**.
+   - Favourites persist using **localStorage**.
+
+5. **Custom Hook**
+   - Data fetching is handled inside a custom hook:
+   - `useFetchPhotos`
+
+6. **Performance Optimization**
+   - `useCallback` used for search handler.
+   - `useMemo` used to compute filtered photos.
+
+## 📷 API Used
+
+https://picsum.photos/v2/list?limit=30
+
+## 🛠️ Project Setup
+
+Clone the repository:
+
+```bash
+git clone <repository-link>
